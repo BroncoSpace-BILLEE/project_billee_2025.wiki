@@ -1,4 +1,4 @@
-# Intro to ROS: Nodes, Topics, and Services
+# Nodes, Topics, and Services
 
 **This doc is heavily condensed and should only serve as a primer for the following articles**
 
